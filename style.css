@@ -642,3 +642,48 @@ h1, h2, h3, .logo {
         text-align: center;
     }
 }
+
+/* Mobile Responsive Fix for Al-Faiz Eco-Friendly */
+@media (max-width: 900px) {
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .logo {
+        font-size: 1.3rem;
+    }
+    .logo span {
+        font-size: 1rem;
+    }
+    .nav-links {
+        display: none; /* Mobile par clean look ke liye menu links hide honge */
+    }
+    .hero {
+        min-height: auto;
+        padding: 40px 0;
+    }
+    .hero-grid {
+        grid-template-columns: 1fr !important;
+        gap: 30px;
+    }
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+    .hero-image img {
+        width: 100%;
+        height: 320px !important; /* Patli patti ke bajaye poori wide image dikhegi */
+    }
+    .hero-btns {
+        flex-direction: column;
+    }
+    .hero-btns .btn {
+        width: 100%;
+        text-align: center;
+    }
+    .products-grid,
+    .eco-grid,
+    .values-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
