@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Faiz Eco-Friendly | Pure Nature, Pure Skincare</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Al-Faiz <span>Eco-Friendly</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#sustainability">Eco-Promise</a>
+                <a href="#quiz-section">Skin Quiz</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="cart-btn" class="cart-btn">
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">100% Organic & Refillable</span>
+                <h1>Natural Radiance, Crafted With Care.</h1>
+                <p>Discover Al-Faiz Eco-Friendly skincare—powered by botanicals, packaged in reusable glass, and
+                    designed for healthy glowing skin.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn btn-primary">Explore Collection</a>
+                    <button id="open-quiz-btn" class="btn btn-outline">Take Skin Quiz</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="Al_faiz.jpg" alt="Al-Faiz Eco-Friendly Skincare Bottles">
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Values Bar -->
+    <section class="values-bar">
+        <div class="container values-grid">
+            <div class="value-item">
+                <h3>🌿 100% Botanical</h3>
+                <p>Zero harsh chemicals or parabens</p>
+            </div>
+            <div class="value-item">
+                <h3>♻️ Refillable Glass</h3>
+                <p>Reduce plastic waste by 80%</p>
+            </div>
+            <div class="value-item">
+                <h3>🐰 Cruelty-Free</h3>
+                <p>Ethically sourced ingredients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Best-Selling Essentials</h2>
+                <p>Switch between the classic glass bottle or our eco-refill pouch.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-id="1" data-name="Hibiscus Glow Serum" data-bottle="28" data-refill="20">
+                    <div class="product-img">
+                        <img src="serum.jpg" alt="Hibiscus Glow Serum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hibiscus Glow Serum</h3>
+                        <p class="desc">Rich in natural antioxidants for deep hydration.</p>
+
+                        <div class="option-toggle">
+                            <button class="opt-btn active" data-type="bottle">Glass Bottle</button>
+                            <button class="opt-btn" data-type="refill">Eco Refill (-25%)</button>
+                        </div>
+
+                        <div class="card-footer">
+                            <span class="price">$28.00</span>
+                            <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-id="2" data-name="Rosehip Clay Cleanser" data-bottle="22"
+                    data-refill="16">
+                    <div class="product-img">
+                        <img src="rosehip_clay.jpg" alt="Rosehip Clay Cleanser">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rosehip Clay Cleanser</h3>
+                        <p class="desc">Gentle daily detox without drying your skin.</p>
+
+                        <div class="option-toggle">
+                            <button class="opt-btn active" data-type="bottle">Glass Bottle</button>
+                            <button class="opt-btn" data-type="refill">Eco Refill (-25%)</button>
+                        </div>
+
+                        <div class="card-footer">
+                            <span class="price">$22.00</span>
+                            <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-id="3" data-name="Pomegranate Night Cream" data-bottle="34"
+                    data-refill="25">
+                    <div class="product-img">
+                        <img src="Pomegranate-Night-Cream.jpg" alt="Pomegranate Night Cream">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pomegranate Night Cream</h3>
+                        <p class="desc">Overnight repair with organic fruit extracts.</p>
+
+                        <div class="option-toggle">
+                            <button class="opt-btn active" data-type="bottle">Glass Jar</button>
+                            <button class="opt-btn" data-type="refill">Eco Refill (-25%)</button>
+                        </div>
+
+                        <div class="card-footer">
+                            <span class="price">$34.00</span>
+                            <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section id="sustainability" class="eco-section">
+        <div class="container eco-grid">
+            <div class="eco-image">
+                <img src="eco-promise.jpg" alt="Eco Friendly Packaging">
+            </div>
+            <div class="eco-content">
+                <span class="badge">Our Eco-Promise</span>
+                <h2>Beauty That Gives Back To The Earth.</h2>
+                <p>Every Al-Faiz Eco-Friendly order plants one tree and uses 100% biodegradable shipping boxes. Keep
+                    your heavy glass bottle and simply order lightweight refill pouches when you run low.</p>
+                <div class="stats">
+                    <div>
+                        <h4>12,500+</h4>
+                        <span>Plastic Bottles Saved</span>
+                    </div>
+                    <div>
+                        <h4>100%</h4>
+                        <span>Recyclable Packaging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Skin Quiz Section -->
+    <section id="quiz-section" class="quiz-banner">
+        <div class="container">
+            <h2>Not Sure Where To Start?</h2>
+            <p>Answer one quick question to find your ideal Al-Faiz routine.</p>
+            <div class="quiz-box">
+                <p class="quiz-question">What is your main skin goal right now?</p>
+                <div class="quiz-options">
+                    <button class="quiz-choice" data-rec="Hibiscus Glow Serum">Deep Hydration & Glow</button>
+                    <button class="quiz-choice" data-rec="Rosehip Clay Cleanser">Clear Pores & Gentle Detox</button>
+                    <button class="quiz-choice" data-rec="Pomegranate Night Cream">Overnight Repair & Softness</button>
+                </div>
+                <div id="quiz-result" class="quiz-result hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand Info -->
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">Al-Faiz <span>Eco-Friendly</span></a>
+                    <p class="footer-tagline">Pure botanical skincare crafted sustainably. Refillable glass bottles and
+                        100% organic ingredients for glowing, healthy skin.</p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Best Sellers</a></li>
+                        <li><a href="#sustainability">Eco-Promise</a></li>
+                        <li><a href="#quiz-section">Skin Quiz</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Newsletter -->
+                <div class="footer-newsletter">
+                    <h4>Join Our Eco-Community</h4>
+                    <p>Get 15% off your first refillable skincare order.</p>
+                    <form class="newsletter-form"
+                        onsubmit="event.preventDefault(); alert('Thank you for subscribing to Al-Faiz Eco-Friendly!');">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Grey Line at the Bottom -->
+            <hr class="footer-line">
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 Al-Faiz Eco-Friendly. Designed for Behance Showcase.</p>
+                <p class="dev-credit">Development by <span>Abiha Shaikh</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slide-out Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Eco Cart</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-msg">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary full-width">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
